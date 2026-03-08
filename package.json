@@ -18,6 +18,8 @@
   "author": "dSebastien <seb@dsebastien.net> (https://www.dsebastien.net)",
   "license": "MIT",
   "dependencies": {
+    "@types/chart.js": "^2.9.41",
+    "chart.js": "^2.9.4",
     "deasync": "^0.1.31",
     "io-ts": "1.4.2",
     "io-ts-reporters": "^1.0.0"
